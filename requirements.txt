@@ -1,0 +1,21 @@
+# Windows 已安装程序检测工具 - 依赖
+#
+# 核心功能（Registry 扫描、基础报告）无需任何外部依赖
+# 以下依赖仅用于可选的 LLM 增强功能
+
+# === LLM API 调用（可选，任选其一即可）===
+
+# DeepSeek（推荐，便宜且中文好）
+openai>=1.0.0          # DeepSeek 兼容 OpenAI SDK
+
+# OpenAI
+# openai>=1.0.0
+
+# Anthropic Claude
+# anthropic>=0.30.0
+
+# 阿里通义千问
+# openai>=1.0.0        # 千问也兼容 OpenAI SDK
+
+# === 本地 LLM（可选）===
+# requests>=2.28.0     # 调用 Ollama 等本地模型
